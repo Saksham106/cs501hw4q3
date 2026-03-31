@@ -1,6 +1,6 @@
 CS501 HW4 Q2
 
-This is a simple Android app for CS501 HW4 Q2 demonstrating basic app functionality.
+This is a simple Android app for CS501 HW4 Q3 demonstrating basic app functionality.
 
 AI Disclosure
 
